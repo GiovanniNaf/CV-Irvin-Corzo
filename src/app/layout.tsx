@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Geist } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -7,15 +7,19 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "CV Irvin Corzo",
-  description: "Curriculum Vitae de Irvin Giovanni Corzo Nafate, desarrolador de Software",
+  title: "Irvin Corzo | Desarrollador de software",
+  description:
+    "Portafolio de Irvin Giovanni Corzo Nafate, desarrollador full stack en Tuxtla Gutiérrez, Chiapas. Creó Traxenda, una comunidad terapéutica en línea.",
 };
+
+// Se ejecuta antes de pintar la página para evitar un parpadeo del tema.
+const themeScript = `(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t})()`;
 
 export default function RootLayout({
   children,
@@ -23,9 +27,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="es" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${bricolage.variable} font-sans antialiased`}
       >
         {children}
       </body>
