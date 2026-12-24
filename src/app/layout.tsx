@@ -15,7 +15,7 @@ const bricolage = Bricolage_Grotesque({
 export const metadata: Metadata = {
   title: "Irvin Corzo | Desarrollador de software",
   description:
-    "Portafolio de Irvin Giovanni Corzo Nafate, desarrollador full stack en Tuxtla Gutiérrez, Chiapas. Creó Traxenda, una comunidad terapéutica en línea.",
+    "Portafolio de Irvin Giovanni Corzo Nafate, desarrollador full stack con más de 3 años de experiencia en Tuxtla Gutiérrez, Chiapas. Creó Traxenda, una comunidad terapéutica en línea.",
 };
 
 // Se ejecuta antes de pintar la página para evitar un parpadeo del tema.

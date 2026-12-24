@@ -139,8 +139,9 @@ export default function Home() {
             <strong className="font-semibold text-text">
               Ingeniero en Desarrollo de Software
             </strong>{" "}
-            de Tuxtla Gutiérrez, Chiapas. Desarrollo full stack con 2 años de
-            experiencia en Next.js, bases de datos y creación de APIs.
+            de Tuxtla Gutiérrez, Chiapas. Más de 3 años de experiencia como
+            desarrollador full stack con Next.js, bases de datos y creación de
+            APIs.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
